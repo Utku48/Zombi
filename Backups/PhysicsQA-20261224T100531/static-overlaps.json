@@ -1,0 +1,116 @@
+{
+ "thresholdMetres": 0.002,
+ "excludes": "ground, pickup and player",
+ "original": [],
+ "intermediate": [
+  [
+   "Old Sedan 06",
+   0,
+   "Sage House",
+   0,
+   0.163,
+   0.98,
+   false
+  ],
+  [
+   "Army Container 03",
+   0,
+   "Harvest Market",
+   4,
+   0.247,
+   2.58,
+   false
+  ],
+  [
+   "Army Container 03",
+   0,
+   "Harvest Market",
+   5,
+   0.125,
+   2.58,
+   false
+  ],
+  [
+   "Jersey Block 03",
+   0,
+   "Jersey Block 02",
+   0,
+   0.022,
+   1.081,
+   false
+  ],
+  [
+   "Shipping Crate 14",
+   0,
+   "Harvest Market",
+   3,
+   0.051,
+   1.19,
+   false
+  ],
+  [
+   "Shipping Crate 15",
+   0,
+   "Harvest Market",
+   0,
+   0.094,
+   1.19,
+   false
+  ],
+  [
+   "Shipping Crate 15",
+   0,
+   "Harvest Market",
+   3,
+   0.354,
+   1.19,
+   false
+  ],
+  [
+   "Shipping Crate 15",
+   0,
+   "Harvest Market",
+   7,
+   0.107,
+   0.915,
+   false
+  ],
+  [
+   "Shipping Crate 16",
+   0,
+   "Harvest Market",
+   3,
+   0.051,
+   1.19,
+   false
+  ],
+  [
+   "Power Pole 13",
+   0,
+   "Shipping Crate 23",
+   0,
+   0.036,
+   1.19,
+   false
+  ],
+  [
+   "Yellow Elm 04",
+   0,
+   "Sage House 03",
+   0,
+   0.297,
+   3.562,
+   false
+  ],
+  [
+   "Bare Elm 05",
+   0,
+   "Cedar Street Flats 02",
+   1,
+   0.296,
+   3.98,
+   false
+  ]
+ ],
+ "final": []
+}

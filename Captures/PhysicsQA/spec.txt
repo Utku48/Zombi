@@ -1,0 +1,59 @@
+Play spec 1920x1080 dt=0,01999999
+PASS start idle 2081823275 0,22 loop=True
+PASS move (0.00, 0.00, 1.00) speed=5,00 state=-526601997 0,60 loop=True
+PASS move (0.00, 0.00, -1.00) speed=5,00 state=-526601997 0,60 loop=True
+PASS move (1.00, 0.00, 0.00) speed=5,00 state=-526601997 0,60 loop=True
+PASS move (-1.00, 0.00, 0.00) speed=5,00 state=-526601997 0,60 loop=True
+PASS move (1.00, 0.00, 1.00) speed=5,00 state=-526601997 0,60 loop=True
+PASS move (-1.00, 0.00, -1.00) speed=5,00 state=-526601997 0,60 loop=True
+PASS rapid reversal & stop
+PASS door end=(-20.340, 0.080, 14.055) wall=Precinct 09 gapMotion=0,0000 depth=0,0000 y=0,080..0,080 speed=0,000 ran=False travel=3,56
+PASS board end=(14.270, 0.080, 14.369) wall=Harvest Market gapMotion=0,0000 depth=0,0000 y=0,080..0,080 speed=0,000 ran=False travel=3,77
+PASS shutter end=(46.300, 0.080, 10.507) wall=Union Freight gapMotion=0,0000 depth=0,0000 y=0,080..0,080 speed=0,000 ran=False travel=0,69
+PASS wall end=(-9.723, 0.080, 19.000) wall=Precinct 09 gapMotion=0,0000 depth=0,0000 y=0,080..0,080 speed=0,000 ran=False travel=1,92
+PASS orbit flat clipped=0 travel=800,4 min=0,05 max=4,50 drift=0,0000
+PASS slide end=(-9.723, 0.080, 22.065) wall=Precinct 09 gapMotion=1,2000 depth=0,0000 y=0,080..0,080 speed=3,536 ran=True travel=3,67
+PASS corner end=(-11.984, 0.080, 29.802) wall= gapMotion=2,3816 depth=0,0000 y=0,080..0,080 speed=5,000 ran=True travel=5,43
+PASS orbit corner clipped=0 travel=800,4 min=1,31 max=4,53 drift=0,0000
+PASS passage end=(-29.620, 0.080, 24.208) wall= gapMotion=2,4000 depth=0,0000 y=0,080..0,080 speed=5,000 ran=True travel=7,21
+PASS orbit alley clipped=0 travel=800,4 min=0,40 max=4,53 drift=0,0000
+FAIL fence end=(-31.264, 0.080, 19.000) wall=Rail Fence 15 gapMotion=0,0000 depth=0,0000 y=0,000..0,262 speed=0,000 ran=False travel=2,34
+PASS car end=(2.848, 0.000, -1.659) wall=Old Sedan gapMotion=0,0000 depth=0,0000 y=0,000..0,000 speed=0,001 ran=False travel=2,31
+PASS barricade end=(0.561, 0.000, 13.961) wall=Jersey Block 08 gapMotion=0,0000 depth=0,0000 y=0,000..0,000 speed=0,000 ran=False travel=2,26
+PASS barrier end=(-1.147, 0.000, -14.630) wall=Work Barrier gapMotion=0,0000 depth=0,0000 y=0,000..0,000 speed=0,002 ran=False travel=2,48
+FAIL container end=(49.500, 0.080, 6.399) wall=Ocean Container 02 gapMotion=0,0000 depth=0,0000 y=0,000..0,253 speed=0,000 ran=False travel=1,75
+PASS border end=(3.000, 0.000, 59.669) wall=Concrete Barrier 04 gapMotion=0,0000 depth=0,0000 y=0,000..0,000 speed=0,000 ran=False travel=3,67
+FAIL curb end=(-9.720, 0.080, 18.000) wall=Precinct 09 gapMotion=2,2715 depth=0,0000 y=0,000..0,262 speed=0,596 ran=True travel=4,22
+PASS cone end=(-0.900, 0.000, -12.908) wall= gapMotion=2,4000 depth=0,0000 y=0,000..0,000 speed=5,000 ran=True travel=2,91
+PASS pickup both hands & UI
+PASS burst 24
+PASS sword idle 1486958411 0,15 loop=True
+PASS raycast AttackButton first=AttackButton
+PASS raycast DefenseButton first=DefenseButton
+PASS layout 1440x1080
+PASS layout 1920x1080
+PASS layout 2340x1080
+PASS layout 2520x1080
+PASS sword running 1602199406 0,78 loop=True
+PASS return to pickup without retrigger
+PASS attack idle 1931649854 0,21 loop=False
+PASS spam & cooldown
+PASS moving attack & simultaneous defense
+PASS guard speed=2,00 -1698150992 0,18 loop=True
+PASS 3 pointer ids
+PASS release speed=5,00
+CURSOR request Locked visible=False
+CURSOR release None visible=True
+PASS equipped end=(-20.340, 0.080, 14.055) wall=Precinct 09 gapMotion=0,0000 depth=0,0000 y=0,080..0,080 speed=0,000 ran=False travel=3,56
+PASS holders stable / no equipment collider
+PROFILE 96 frames elapsed=0,90s cpu_ms=1969 logical=8 draws=333 batches=333 tris=425075 mem=330556358
+PROFILE Main Thread TimeNanoseconds median=9222100 p95=11827200
+PROFILE GC Allocated In Frame Bytes median=17510 p95=17931
+PROFILE Total Used Memory Bytes median=653373645 p95=653676839
+PROFILE Draw Calls Count Count median=332 p95=333
+PROFILE Triangles Count Count median=423163 p95=425435
+PROFILE Batches Count Count median=332 p95=333
+PROFILE Physics.Simulate TimeNanoseconds median=0 p95=464500
+PROFILE BehaviourUpdate TimeNanoseconds median=61300 p95=101700
+PROFILE PlayerLoop TimeNanoseconds median=2577500 p95=3521700
+DONE

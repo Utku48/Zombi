@@ -1,0 +1,11 @@
+Universal Animation Library 2 [Standard] by Quaternius
+https://quaternius.itch.io/universal-animation-library-2
+https://quaternius.com/packs/universalanimationlibrary2.html
+
+CC0 1.0 Universal. See the original License.txt in this directory.
+The Unity source UAL2_Standard.fbx has no root motion. Only selected takes were imported.
+Sword Attack combines Sword_Regular_A and Sword_Regular_A_Rec, retimed with a new
+hand trajectory and a shield arm pose fitted to the current character.
+Shield Block is adapted from Idle_Shield_Loop with the character's sword grip.
+Sword Running uses the existing project running cycle and a custom armed arm pose.
+The equipment meshes, combat icons and pickup textures are original project art.
